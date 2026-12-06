@@ -1,6 +1,6 @@
 # same loop as pipeline/stream_ivf.py, plus a log of when each chunk becomes searchable
-# run with python -m experiment.latency_throughput_experiment.stream_ivf_logged <speed>
-# writes results/stream_speed<speed>.csv, one row per chunk
+# run with python -m experiment.latency_throughput_experiment.stream_ivf_logged <speed> [results_dir]
+# writes <results_dir>/stream_speed<speed>.csv, one row per chunk (default: this folder's results/)
 
 import csv
 import json
@@ -32,12 +32,13 @@ def read_embeddings(files):
 
 
 def main():
-    if len(sys.argv) != 2:
-        sys.exit("usage: python -m experiment.latency_throughput_experiment.stream_ivf_logged <speed>")
-    log_path = os.path.join(RESULTS_DIR, f"stream_speed{sys.argv[1]}.csv")
+    if len(sys.argv) not in (2, 3):
+        sys.exit("usage: python -m experiment.latency_throughput_experiment.stream_ivf_logged <speed> [results_dir]")
+    results_dir = sys.argv[2] if len(sys.argv) == 3 else RESULTS_DIR
+    log_path = os.path.join(results_dir, f"stream_speed{sys.argv[1]}.csv")
     if os.path.exists(log_path):
         sys.exit(f"{log_path} already exists, delete it first to rerun this speed")
-    os.makedirs(RESULTS_DIR, exist_ok=True)
+    os.makedirs(results_dir, exist_ok=True)
 
     ivf = IVFIndex.load(STATIC_INDEX_PATH)
     print(f"loaded static index ({ivf.index.ntotal} vectors), logging to {log_path}", flush=True)

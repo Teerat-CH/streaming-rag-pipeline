@@ -9,7 +9,7 @@ import time
 from data.release_stream import INBOX, MANIFEST, release
 
 MAX_DOCS = 2000
-WARMUP_DOCS = 12
+WARMUP_DOCS = 24
 WARMUP_WAIT_S = 30
 WARMUP_PREFIX = "WARMUP-"
 

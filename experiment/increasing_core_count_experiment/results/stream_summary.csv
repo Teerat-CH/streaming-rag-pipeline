@@ -1,0 +1,6 @@
+file,docs,throughput_docs_per_s,latency_median_s,latency_p95_s,latency_max_s
+stream_speed50_k1.csv,1993,5.33,217.05,365.88,367.91
+stream_speed50_k16.csv,1993,14.77,110.24,128.21,134.54
+stream_speed50_k2.csv,1993,8.96,192.93,210.88,218.56
+stream_speed50_k4.csv,1993,11.38,147.55,167.48,174.67
+stream_speed50_k8.csv,1993,12.87,115.26,133.21,144.32

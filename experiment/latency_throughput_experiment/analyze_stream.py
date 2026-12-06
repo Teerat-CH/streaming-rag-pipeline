@@ -1,11 +1,13 @@
 # report latency and throughput for each stream_speed<speed>.csv log
-# run with python -m experiment.latency_throughput_experiment.analyze_stream
+# run with python -m experiment.latency_throughput_experiment.analyze_stream [results_dir]
+# default: this folder's results/
 
 import glob
+import sys
 
 import pandas as pd
 
-RESULTS_DIR = "experiment/latency_throughput_experiment/results"
+RESULTS_DIR = sys.argv[1] if len(sys.argv) > 1 else "experiment/latency_throughput_experiment/results"
 
 rows = []
 for path in sorted(glob.glob(f"{RESULTS_DIR}/stream_speed*.csv")):
