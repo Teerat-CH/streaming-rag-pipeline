@@ -1,0 +1,9 @@
+timestamp,docs,mode,k,limit,chunks,startup_s,warmup_s,run_s,index_s,docs_per_s,chunk_ids_sha256,vectors_path
+2026-12-05T23:26:33,data/mini_docs.tsv,single,4,500,4808,0.0000,0.1749,51.2332,0.0088,9.7593,b51a6501f88b3b2b04f31d4cfada7e4b650a976c4981ff80fce720616ed1023e,experiment/data/vectors_mini_docs_single_k4_n500_20261205T232633.npy
+2026-12-05T23:27:30,data/mini_docs.tsv,spark,4,500,4808,3.3713,7.2426,43.8820,0.0078,11.3942,b51a6501f88b3b2b04f31d4cfada7e4b650a976c4981ff80fce720616ed1023e,experiment/data/vectors_mini_docs_spark_k4_n500_20261205T232730.npy
+2026-12-05T23:28:32,data/mini_docs.tsv,single,4,1000,8897,0.0000,0.1429,99.1520,0.0162,10.0855,d63fe42f7b3e700def0a04dfb7ee52cf8e69a9e998d29d313dba198791e46515,experiment/data/vectors_mini_docs_single_k4_n1000_20261205T232832.npy
+2026-12-05T23:30:17,data/mini_docs.tsv,spark,4,1000,8897,3.0779,7.2719,79.5839,0.0146,12.5654,d63fe42f7b3e700def0a04dfb7ee52cf8e69a9e998d29d313dba198791e46515,experiment/data/vectors_mini_docs_spark_k4_n1000_20261205T233017.npy
+2026-12-05T23:31:53,data/mini_docs.tsv,single,4,2000,18326,0.0000,0.1504,203.6164,0.0206,9.8224,a9ea92395d6bbdf1d4c96e057bc640e2df7ef1e4d9ef81b8bf8ffe4331298674,experiment/data/vectors_mini_docs_single_k4_n2000_20261205T233153.npy
+2026-12-05T23:35:23,data/mini_docs.tsv,spark,4,2000,18326,3.0677,7.4688,186.1726,0.0219,10.7427,a9ea92395d6bbdf1d4c96e057bc640e2df7ef1e4d9ef81b8bf8ffe4331298674,experiment/data/vectors_mini_docs_spark_k4_n2000_20261205T233523.npy
+2026-12-05T23:38:47,data/mini_docs.tsv,single,4,4000,36514,0.0000,0.1574,400.6496,0.0341,9.9838,e4bd30a7e3cd2ea00df72f231f06f36f6f4b126194ba221f5ed04ca0c782c2b3,experiment/data/vectors_mini_docs_single_k4_n4000_20261205T233847.npy
+2026-12-05T23:45:34,data/mini_docs.tsv,spark,4,4000,36514,3.3352,7.4515,374.5436,0.0328,10.6797,e4bd30a7e3cd2ea00df72f231f06f36f6f4b126194ba221f5ed04ca0c782c2b3,experiment/data/vectors_mini_docs_spark_k4_n4000_20261205T234534.npy
